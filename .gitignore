@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+gameedu.db
+gameedu_smoke.db
