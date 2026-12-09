@@ -11,6 +11,8 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
+Тему інтерфейсу налаштовано на світлу в `.streamlit/config.toml`. Запускайте застосунок із кореневої папки проєкту; після зміни конфігурації перезапустіть Streamlit.
+
 За замовчуванням дані зберігаються у файлі `gameedu.db` (SQLite) у робочій папці. Для підключення PostgreSQL встановіть рядок підключення у змінній `DATABASE_URL`, наприклад:
 
 ```powershell

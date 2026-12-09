@@ -43,8 +43,35 @@ st.markdown(
     [data-testid="stMain"] [data-testid="stExpander"] summary {
         color: #1f2937;
     }
-    [data-testid="stMain"] input,
-    [data-testid="stMain"] textarea,
+    [data-testid="stMain"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    [data-testid="stMain"] textarea {
+        color: #111827;
+        -webkit-text-fill-color: #111827;
+        background-color: #ffffff;
+        border-color: #cbd5e1;
+        caret-color: #4f46e5;
+    }
+    [data-testid="stMain"] input::placeholder,
+    [data-testid="stMain"] textarea::placeholder {
+        color: #6b7280;
+        -webkit-text-fill-color: #6b7280;
+        opacity: 1;
+    }
+    [data-testid="stMain"] [data-baseweb="select"] > div {
+        color: #111827;
+        background-color: #ffffff;
+        border-color: #cbd5e1;
+    }
+    [data-testid="stMain"] [role="listbox"] {
+        color: #111827;
+        background-color: #ffffff;
+    }
+    [data-testid="stMain"] [role="option"] {
+        color: #111827;
+    }
+    [data-testid="stMain"] [role="option"]:hover {
+        background-color: #eef2ff;
+    }
     [data-testid="stMain"] [data-baseweb="select"] *,
     [data-testid="stMain"] [data-baseweb="input"] * {
         color: #111827;
@@ -66,6 +93,14 @@ st.markdown(
     [data-testid="stSidebar"] label,
     [data-testid="stSidebar"] [data-testid="stWidgetLabel"] {
         color: #d7deeb;
+    }
+    [data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+        color: #9ca3af;
+    }
+    [data-testid="stSidebar"] [data-testid="stRadio"] label,
+    [data-testid="stSidebar"] [data-testid="stRadio"] p,
+    [data-testid="stSidebar"] [data-testid="stRadio"] span {
+        color: #e5e7eb;
     }
     [data-testid="stSidebar"] h1,
     [data-testid="stSidebar"] h2 {
